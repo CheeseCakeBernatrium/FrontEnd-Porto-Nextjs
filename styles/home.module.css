@@ -1,0 +1,88 @@
+.contentDiv{
+    margin: 170px 40px 20px 40px;
+}
+
+.contentDiv Button{
+    background-color: var(--orange);
+    box-shadow: 0px 6px 0px var(--darkorange);
+}
+
+.homePage{
+    scroll-margin-top: 150px;
+    align-self: center;
+    align-content: center;
+    text-align: center;
+}
+
+.homePage h1{
+    font-size: 100px;
+}
+
+.homePage img{
+    width: 200px;
+    height: 200px;
+    border: 1px solid var(--foreground);
+    border-radius: 5px;
+}
+
+.homePage p{
+    font-size: 30px;
+}
+
+.descriptionPage{
+    scroll-margin-top: 150px;
+    margin-top: 100px;
+}
+
+.descriptionPage h1{
+    font-size: 40px;
+    line-height: 1.6;
+}
+
+.descriptionPage p{
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.creationsPage{
+    scroll-margin-top: 150px;
+    text-align: right;
+    margin-top: 100px;
+}
+
+.creationsPage p{
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.creationsPage h1{
+    font-size: 40px;
+    line-height: 1.6;
+}
+
+.creationsGrid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(10px, 1fr));
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.creationsGrid img{
+    width: 300px;
+    height: 300px;
+}
+
+.contactsPage{
+    scroll-margin-top: 150px;
+    margin-top: 100px;
+}
+
+.contactsPage p{
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.contactsPage h1{
+    font-size: 40px;
+    line-height: 1.6;
+}
